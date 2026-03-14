@@ -1,9 +1,9 @@
 import React from 'react';
-import PersonalPositioningCanvas from './canvas/personal_positioning_canvas';
+import SampleNinja from './sampleninja/SampleNinja';
 
 function App() {
   return (
-    <PersonalPositioningCanvas />
+    <SampleNinja />
   );
 }
 
